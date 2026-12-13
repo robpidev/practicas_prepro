@@ -146,23 +146,21 @@ $K = 0$. Por tanto
 
 \subsubsection*{Incertidumbre por resolución del pie de rey}
 
-\todo{A5.2: la ec. (115) fija $a = r/2$ con $r = d/m$ y $m = 2$, pero la sustitución usa $(0{,}05/2)/\sqrt{3} = 14{,}43~\mu$m, que corresponde a $a = r$. Con $a = 0{,}0125$ serían 7,22~$\mu$m. Elegir y justificar.}
-
-El límite de discriminación instrumental define un intervalo de semiamplitud $a = r/2$.
-Para escalas vernier se toma $r = d/m$, con $d = 0.05$ mm la división de escala
-deducida en \eqref{eq:resolucion-vernier} y $m = 2$. Aplicando
-\eqref{eq:componente-general},
+La lectura del vernier es un múltiplo de la resolución $r = d = 0.05$ mm deducida en
+\eqref{eq:resolucion-vernier}. Modelando esa cuantización como una distribución
+rectangular de semiamplitud $a = r/2$, la
+ecuación~\eqref{eq:componente-general} da
 
 \begin{equation}
-    u(L_{i_r}) = \frac{r}{\sqrt{3}} = \frac{d / m}{\sqrt{3}} ,
+    u(L_{i_r}) = \frac{a}{\sqrt{3}} = \frac{r}{2\sqrt{3}} ,
     \label{eq:sigma-Lir}
 \end{equation}
 
-de modo que, sustituyendo los valores del instrumento,
+de modo que, sustituyendo el valor del instrumento,
 
 \begin{equation}
     \therefore\quad u(L_{i_r}) =
-    \frac{0.05/2}{\sqrt{3}}\ \text{mm} \approx 14.43\ \mu\text{m}.
+    \frac{0.05}{2\sqrt{3}}\ \text{mm} \approx 14.43\ \mu\text{m}.
     \label{eq:sigma-Lir-valor}
 \end{equation}
 
@@ -376,7 +374,7 @@ como
         + \left(\frac{L}{2\sqrt{3}}\right)^2
         + \left(\frac{J}{2\sqrt{3}}\right)^2
         + \left(\frac{K}{2\sqrt{3}}\right)^2
-        + \left(\frac{d/m}{\sqrt{3}}\right)^2
+        + \left(\frac{r}{2\sqrt{3}}\right)^2
     \Bigg] \nonumber \\[4pt]
     &\quad + [-1 + \alpha_{BP} \, \delta T]^2
     \Bigg[

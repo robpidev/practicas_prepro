@@ -3,7 +3,7 @@
 Todo lo que hay que corregir en `inf/`, derivado de la evaluación técnica (`inf/revition.pdf`) más
 las inconsistencias encontradas al contrastar el texto con las tablas y los notebooks.
 
-**Progreso: 12 / 78** (12 hechos · 66 pendientes)
+**Progreso: 13 / 78** (13 hechos · 65 pendientes)
 
 ## Estado de la revisión (auditoría del 12 dic 2026)
 
@@ -146,7 +146,7 @@ documental citado**.
   - **Problema:** mensurando ambiguo: media de 3 posiciones vs lectura individual.
   - **Cambio:** declararlo y ajustar el presupuesto (el contacto no se suma dos veces).
 
-- [ ] **A5.2** · p. 43 · P1 · ✅
+- [x] **A5.2** · p. 43 · P1 · ✅
   - **Problema:** ec. (115) fija `a = r/2` con `r = d/m`, `m = 2`; la sustitución (116) usa `(0.05/2)/√3` = 14,43 µm, que corresponde a `a = r`, no a `r/2` (con `a = 0,0125` serían 7,22 µm).
   - **Cambio:** elegir y justificar en `PR/p4-componentes.tex`: u = 14,43 (m = 1) o u = 7,22 (subdivisión visual).
   - **Verificación:** coherente con "múltiplos de 0,05 mm" de `p1-datos.tex`.
