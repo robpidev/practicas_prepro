@@ -6,7 +6,16 @@
 
 \subsubsection{Componentes de incertidumbre de la indicación}
 
-\todo{A5.1: declarar si el resultado es la media de tres posiciones o una lectura individual; hoy el presupuesto suma el contacto como si fuera una lectura suelta.}
+El resultado de la calibración es el \textbf{error de indicación correspondiente a la
+media de las tres posiciones} superior, central e inferior de las mordazas, que es el
+estimador que se reporta en la Tabla~\ref{tab:pie-rey-vpc}. Las componentes que siguen
+se refieren, por tanto, a esa media: la repetibilidad entra como $s_R/\sqrt{n}$,
+incertidumbre de la media de las cinco lecturas, mientras que la dispersión entre
+posiciones entra como componente tipo~B rectangular, porque es \emph{sistemática}
+—depende del paralelismo de las mordazas y no se reduce al promediar—, con semiamplitud
+$a = E/2$ sobre el rango observado. Si se requiriera el error de una lectura individual
+en lugar del de la media, habría que sustituir $s_R/\sqrt{n}$ por $s_R$ y la
+incertidumbre expandida pasaría de $51.68$ a $71.2\ \mu\text{m}$.
 
 Sea $L_i$ la indicación del pie de rey. Conforme a la
 ecuación~\eqref{eq:discrete-std-x-i}, su varianza es

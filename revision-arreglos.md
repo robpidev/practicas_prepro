@@ -3,7 +3,7 @@
 Todo lo que hay que corregir en `inf/`, derivado de la evaluación técnica (`inf/revition.pdf`) más
 las inconsistencias encontradas al contrastar el texto con las tablas y los notebooks.
 
-**Progreso: 13 / 78** (13 hechos · 65 pendientes)
+**Progreso: 15 / 78** (15 hechos · 63 pendientes)
 
 ## Estado de la revisión (auditoría del 12 dic 2026)
 
@@ -142,7 +142,7 @@ documental citado**.
 
 ### A5. Modelo de incertidumbre
 
-- [ ] **A5.1** · p. 40–47 · P1 · ✅
+- [x] **A5.1** · p. 40–47 · P1 · ✅
   - **Problema:** mensurando ambiguo: media de 3 posiciones vs lectura individual.
   - **Cambio:** declararlo y ajustar el presupuesto (el contacto no se suma dos veces).
 
@@ -151,7 +151,7 @@ documental citado**.
   - **Cambio:** elegir y justificar en `PR/p4-componentes.tex`: u = 14,43 (m = 1) o u = 7,22 (subdivisión visual).
   - **Verificación:** coherente con "múltiplos de 0,05 mm" de `p1-datos.tex`.
 
-- [ ] **A5.3** · p. 40 · P2 · ✅
+- [x] **A5.3** · p. 40 · P2 · ✅
   - **Problema:** semiamplitud del contacto `a = E/2` sin justificar.
   - **Cambio:** justificarla con PC-012 o cambiar de modelo.
 
