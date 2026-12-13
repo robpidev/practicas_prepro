@@ -6,6 +6,8 @@
 
 \subsubsection{Componentes de incertidumbre de la indicación}
 
+\todo{A5.1: declarar si el resultado es la media de tres posiciones o una lectura individual; hoy el presupuesto suma el contacto como si fuera una lectura suelta.}
+
 Sea $L_i$ la indicación del pie de rey. Conforme a la
 ecuación~\eqref{eq:discrete-std-x-i}, su varianza es
 $u^2(L_i) = \bk{(L_i - \bk{L_i})^2}$, suma en cuadratura de las componentes
@@ -28,6 +30,8 @@ ecuación~\eqref{eq:sigma-rectangular}, de modo que
 La componente asociada al error de contacto de la superficie parcial,
 $u(L_{i_E})$, se dedujo en la ecuación~\eqref{eq:sigma-LiE}. A continuación se
 estiman las restantes aplicando \eqref{eq:componente-general}.
+
+\todo{A4.2: unificar el criterio: la sección anterior elige 200~mm como punto crítico y aquí se repiten mediciones en 250~mm. Explicar la elección una sola vez.}
 
 \subsubsection*{Error de repetibilidad de contacto de la superficie parcial}
 
@@ -63,6 +67,8 @@ desviación estándar experimental $s_R = 27.39\ \mu\text{m}$, de modo que
     \label{eq:sigma-LiR-valor}
 \end{equation}
 
+\todo{A4.3: la diferencia de 80~$\mu$m (250,00 vs 250,08~mm) se atribuye a deriva sin evidencia. Revisar hojas originales; si no se verifica, rotularla como hipótesis.}
+
 Las cinco repeticiones se tomaron en una tanda distinta de las mediciones de la
 Tabla~\ref{tab:pie-rey-datos}, donde las tres lecturas de $250$ mm fueron
 $250.00$ mm. La diferencia de $0.08$ mm entre la media de las repeticiones
@@ -82,6 +88,8 @@ desfavorable $S = \max(S_{E-I}, S_{E-P})$ y aplicando
     u(L_{i_S}) = \frac{\max(S_{E-I}, S_{E-P})}{2\sqrt{3}} .
     \label{eq:sigma-LiS}
 \end{equation}
+
+\todo{A4.4/A4.5: documentar el patrón y montaje de interiores y profundidad, y vincular $L$, $J$ y $K$ a sus registros.}
 
 El ensayo se efectúa sobre un cilindro patrón de $10$ mm, midiéndolo en tres
 posiciones sobre la generatriz (superior, central e inferior) con cada una de las
@@ -138,6 +146,8 @@ $K = 0$. Por tanto
 
 \subsubsection*{Incertidumbre por resolución del pie de rey}
 
+\todo{A5.2: la ec. (115) fija $a = r/2$ con $r = d/m$ y $m = 2$, pero la sustitución usa $(0{,}05/2)/\sqrt{3} = 14{,}43~\mu$m, que corresponde a $a = r$. Con $a = 0{,}0125$ serían 7,22~$\mu$m. Elegir y justificar.}
+
 El límite de discriminación instrumental define un intervalo de semiamplitud $a = r/2$.
 Para escalas vernier se toma $r = d/m$, con $d = 0.05$ mm la división de escala
 deducida en \eqref{eq:resolucion-vernier} y $m = 2$. Aplicando
@@ -170,6 +180,8 @@ ecuaciones~\eqref{eq:sigma-LiE} a~\eqref{eq:sigma-Lir-valor}:
 \end{equation}
 
 \subsubsection{Incertidumbre debida a los patrones de referencia \texorpdfstring{$u(L_{BP})$}{sigma(LBP)}}
+
+\todo{A5.4: $u(L_{BP})$ se evalúa solo con la pila de 250~mm y se aplica a los cinco puntos; calcularla por punto y discutir correlación y película de adherencia.}
 
 La longitud de referencia $L_{BP}$ incorpora dos contribuciones independientes. Sea
 $U_{Lq,cal}$ la incertidumbre expandida que el certificado reporta para el bloque $q$

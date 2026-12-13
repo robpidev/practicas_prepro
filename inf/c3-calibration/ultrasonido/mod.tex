@@ -13,6 +13,8 @@ medidores de espesores por ultrasonido}), con la técnica de eco de pulso descri
 en la Sección~\ref{sec:ut}.
 
 \vspace{12pt}
+\todo{C2.1/C2.2: registrar espesores de ajuste de cero y velocidad, sonda, acoplante, temperatura y velocidad configurada; indicar si el mismo bloque sirvió para ajuste y verificación.}
+
 \subsubsection*{Equipos e instrumentos utilizados:}
 \begin{tabular}{ll}
 Patrón escalonado de acero & \\[3pt]
@@ -84,6 +86,8 @@ $\alpha$ para el acero, la expresión linealizada es
   \label{eq:ut-e-model}
 \end{equation}
 
+\todo{C2.3: $u(\delta c_L)$ aparece en el capítulo de END y desaparece del presupuesto; justificar su exclusión o incorporarlo.}
+
 donde $\delta l_{res}$ entra como corrección aditiva de la indicación. La función
 depende de cinco variables independientes, por lo que su varianza se obtiene con la
 ley de propagación de la ecuación~\eqref{eq:error-std-values}. Evaluando los
@@ -138,6 +142,8 @@ ecuación~\eqref{eq:sigma-rectangular}:
   \label{eq:ut-sigma-res}
 \end{equation}
 
+\todo{C1.1: citar el origen documental de la deriva 0,10~mm (no existe ningún 0,12; era un artefacto de extracción de PDF). C1.4: si cambia, regenerar tablas 18 y 19.}
+
 La incertidumbre del patrón escalonado combina el certificado de calibración, con
 $U_{cert} = 0.05$ mm y $k = 2$, y la deriva dimensional máxima
 $U_{der} = 0.1$ mm tratada como rectangular:
@@ -155,6 +161,8 @@ de donde
   \approx 62.9\ \mu\text{m}.
   \label{eq:ut-sigma-PE-valor}
 \end{equation}
+
+\todo{C1.3: ``casi siete veces mayor que la repetibilidad'' es ambiguo: frente a la repetibilidad típica ($\approx$ 10~$\mu$m) son 6,3; frente al punto peor (16,55~$\mu$m), 3,8. Precisar el referente.}
 
 Esta componente es casi siete veces mayor que la repetibilidad del instrumento y
 domina el balance final. Para el coeficiente de dilatación del acero,
@@ -222,7 +230,11 @@ repetibilidad y no de la longitud.
 \subsubsection{Resultados numéricos de la calibración}
 \label{sec:ut-resultados}
 
+\todo{C2.4: falta el error corregido por certificado y la $U$ por punto.}
+
 \input{c3-calibration/ultrasonido/tablas/t3.tex}
+
+\todo{C1.2: el 93,3~\% es del patrón completo (certificado + deriva); solo la deriva aporta $\approx$ 78,6~\%.}
 
 La incertidumbre expandida crece de $126.1\ \mu\text{m}$, en $2.50$ mm, a
 $130.2\ \mu\text{m}$, en $17.50$ mm. El balance del punto más desfavorable se
@@ -282,6 +294,8 @@ resolución ($0.2\ \%$); los términos térmicos no alcanzan el $0.001\ \%$.
 incertidumbre expandida ($k=2$) en cada valor patrón.}
 \label{fig:ut-error-U}
 \end{figure}
+
+\todo{C2.5/C2.6/C2.7: contrastar con la ficha INSIZE ($\pm 50~\mu$m para $H<10$~mm y $\pm(50+H)~\mu$m para $10 \leq H \leq 25$~mm). Con $w = U$ la banda de aceptación queda vacía: no se puede decidir conformidad. Corregir la conclusión de que el equipo carece de EMPE y explicar el desajuste entre el intervalo ensayado (2,5--25~mm) y el de la ficha.}
 
 El reparto de la Tabla~\ref{tab:ut-balance} explica el resultado: la incertidumbre
 está gobernada por el patrón y no por el instrumento. Con un patrón de menor deriva,

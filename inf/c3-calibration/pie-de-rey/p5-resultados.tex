@@ -91,6 +91,8 @@ ecuación~\eqref{eq:sigma-c-num},
     \label{eq:sigma-c-num-valor}
 \end{equation}
 
+\todo{A5.5: reportar error $+$ $U$ por punto con $k$ y alcance, en lugar de una sola $U = 51{,}68~\mu$m.}
+
 y aplicando \eqref{eq:incertidumbre-expandida} con $k = 2$,
 
 \begin{equation}
@@ -114,25 +116,25 @@ entre ambas magnitudes da
 \end{equation}
 
 de modo que la incertidumbre de la calibración es menor que la tolerancia del
-instrumento y el resultado permite decidir conformidad.
+instrumento, condición necesaria para poder decidir conformidad.
 
 Sea $\eta = \text{EMPE} - U$ la semiamplitud de la banda de aceptación. La guía
 ILAC-G8~\cite{ilac2019decision} establece la regla de decisión: el instrumento se
-declara conforme sin riesgo cuando $|E| \le \eta$, queda en la zona de incertidumbre
+declara conforme cuando $|E| \le \eta$, queda en la zona de incertidumbre
 cuando $\eta < |E| \le \text{EMPE} + U$, y se declara no conforme en otro caso.
 Sustituyendo los valores de este ensayo,
 
 \begin{equation}
-    \eta = \text{EMPE} - U \approx 80 - 51.68 = 28.3\ \mu\text{m}.
+    \eta = \text{EMPE} - U = 80 - 51.68 = 28.32\ \mu\text{m}.
     \label{eq:banda-aceptacion}
 \end{equation}
 
 Los cinco errores de indicación de la Tabla~\ref{tab:pie-rey-vpc} se comparan con
-ambos umbrales en la Tabla~\ref{tab:pie-rey-conformidad}: tres puntos caen
-holgadamente dentro de la banda de aceptación, el de $200$ mm
-($+26.4\ \mu\text{m}$) apenas dentro y el de $150$ mm ($+28.2\ \mu\text{m}$) en la
-zona de incertidumbre, donde el error permanece dentro de tolerancia pero la
-incertidumbre del método impide afirmar conformidad sin riesgo.
+ambos umbrales en la Tabla~\ref{tab:pie-rey-conformidad}: los puntos de $50$, $100$ y
+$250$ mm caen holgadamente dentro de la banda de aceptación, mientras que los de
+$200$ mm ($+29.9\ \mu\text{m}$) y $150$ mm ($+30.7\ \mu\text{m}$) quedan en la zona de
+incertidumbre, donde el error permanece dentro de tolerancia pero la incertidumbre del
+método impide afirmar conformidad.
 
 \begin{table}[H]
 \centering
@@ -143,16 +145,18 @@ EMPE y a la banda de aceptación de la regla de decisión.}
 \toprule
 $VP$ (mm) & $E$ ($\mu$m) & $|E| - \eta$ ($\mu$m) & Zona \\
 \midrule
-$50$  & $-1.7$ & $-30.0$ & aceptación \\
-$100$ & $13.2$ & $-15.1$ & aceptación \\
-$150$ & $28.2$ & $-0.1$   & zona de incertidumbre \\
-$200$ & $26.4$ & $-1.9$   & aceptación \\
-$250$ & $-8.6$ & $-36.9$ & aceptación \\
+$50$  & $-0.9$ & $-27.5$ & aceptación \\
+$100$ & $14.9$ & $-13.4$ & aceptación \\
+$150$ & $30.7$ & $+2.4$  & zona de incertidumbre \\
+$200$ & $29.9$ & $+1.6$  & zona de incertidumbre \\
+$250$ & $-4.3$ & $-24.0$ & aceptación \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-El máximo error de indicación es $+28.2\ \mu\text{m}$ en $150$ mm, el $35$\,\% del
-límite permitido. El instrumento cumple, pero el margen disponible frente al EMPE es
-reducido y conviene repetir la calibración si el instrumento sufre golpes o desgaste
-apreciable.
+El máximo error de indicación es $+30.7\ \mu\text{m}$ en $150$ mm, el $38$\,\% del
+límite permitido, y ningún punto supera el EMPE. Dos de los cinco puntos quedan, sin
+embargo, en la zona de incertidumbre: con este presupuesto el instrumento no puede
+declararse conforme en $150$ y $200$ mm, y esa conclusión se limita a la medición de
+exteriores en el intervalo ensayado, de $50$ a $250$ mm. Conviene repetir la
+calibración si el instrumento sufre golpes o desgaste apreciable.

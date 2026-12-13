@@ -49,7 +49,9 @@ serie. El error de indicación elemental se calcula como
     \label{eq:reloj-E-simple}
 \end{equation}
 
-en micrómetros. La Tabla~\ref{tab:reloj-ascenso} recoge la serie de ascenso.
+en micrómetros. \todo{B2.5: solo hay serie de ascenso; añadir recorrido descendente e histéresis o declarar que no se evaluaron.}
+
+La Tabla~\ref{tab:reloj-ascenso} recoge la serie de ascenso.
 
 \input{c3-calibration/reloj-comparador/tablas/t1.tex}
 
@@ -179,6 +181,8 @@ ecuación~\eqref{eq:sigma-media-experimental}:
 
 \input{c3-calibration/reloj-comparador/tablas/t2.tex}
 
+\todo{B1.2: $s/\sqrt{5} = 3{,}16~\mu$m viene de las cinco repeticiones de 7~mm; justificar su uso en los puntos con una sola lectura.}
+
 Los valores numéricos de $\bar I$, $s_R$, $u(\bar I)$ y del alcance de
 repetibilidad $f_w$, obtenidos de las cinco lecturas de la
 Tabla~\ref{tab:reloj-repetibilidad}, se recogen en la
@@ -197,6 +201,8 @@ anulan y el error corregido queda
     = E(1 + \alpha\,\Delta T_i).
     \label{eq:reloj-E-corr}
 \end{equation}
+
+\todo{B3.1: unificar la convención térmica con el pie de rey (allí se aplican dos correcciones y aquí una).}
 
 La Tabla~\ref{tab:reloj-correccion} compara ambos errores en los diez puntos: la
 corrección máxima es de $0.0003\ \mu\text{m}$, irrelevante frente a la incertidumbre
@@ -256,6 +262,8 @@ límite de discriminación es $d/m$, de modo que, con semiamplitud $a = (d/m)/2$
   u(\delta l_{res}) = \frac{d/m}{2\sqrt{3}}.
   \label{eq:reloj-sigma-res}
 \end{equation}
+
+\todo{B1.1/B1.3: pantalla digital de 0,01~mm $\rightarrow$ 0,01/$\sqrt{12}$ = 2,89~$\mu$m, no 0,577~$\mu$m (subdivisión visual sin evidencia). Revisar solapamiento con la repetibilidad.}
 
 Con $d = 0.01$ mm y $m = 5$ partes de estimación visual,
 
@@ -435,6 +443,8 @@ indicación queda, con factor de cobertura $k$, como
   \label{eq:reloj-U}
 \end{align}
 
+\todo{B2.1/B2.2: falta la sección de conformidad. Añadir regla ILAC-G8, ficha del ID-S1012M (EMPE y resolución) y resultado por punto.}
+
 Adoptando $k = 2$ \parencite{jcgm2008gum, inacal_pc014}, la
 ecuación~\eqref{eq:reloj-U} queda completamente determinada por las componentes
 anteriores y permite evaluar $U(E)$ punto a punto a lo largo del alcance del
@@ -442,6 +452,8 @@ instrumento. El balance correspondiente al punto de $10$ mm se muestra en la
 Tabla~\ref{tab:reloj-balance}.
 
 \input{c3-calibration/reloj-comparador/tablas/t3.tex}
+
+\todo{B2.3/B2.4: con $U = 7{,}11~\mu$m, $\eta = 12{,}89~\mu$m; los puntos con $+20~\mu$m (2, 6 y 8~mm) caen en zona de incertidumbre, no en ``no cumple''. Distinguir error de indicación y recorrido de errores.}
 
 \subsubsection{Resultados numéricos de la calibración}
 \label{sec:reloj-resultados}
