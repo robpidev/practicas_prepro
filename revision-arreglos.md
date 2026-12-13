@@ -3,7 +3,7 @@
 Todo lo que hay que corregir en `inf/`, derivado de la evaluación técnica (`inf/revition.pdf`) más
 las inconsistencias encontradas al contrastar el texto con las tablas y los notebooks.
 
-**Progreso: 16 / 78** (16 hechos · 62 pendientes)
+**Progreso: 22 / 78** (22 hechos · 56 pendientes)
 
 ## Estado de la revisión (auditoría del 12 dic 2026)
 
@@ -80,7 +80,7 @@ documental citado**.
   - **Cambio:** regenerar `PR/tablas/t7.tex` y conciliar `X̄ − VP` con `PC − VPC`.
   - **Verificación:** 33,33 vs 30,74 µm; diferencia térmica 2,59 µm.
 
-- [ ] **A2.3** · p. 47 · P2 · 🔎
+- [x] **A2.3** · p. 47 · P2 · 🔎
   - **Problema:** los pesos del balance (Tabla 8) dependen del redondeo de U.
   - **Cambio:** recalcular `PR/tablas/t6.tex` con cifras sin redondear.
   - **Verificación:** suma de pesos = 100,0 %.
@@ -124,7 +124,7 @@ documental citado**.
   - **Problema:** el texto dice que la dispersión máxima está en 100 y 200 mm; la Tabla 5 tiene 100, 150 y 200.
   - **Cambio:** añadir 150 mm en `PR/p3-reduccion.tex` y revisar el desempate.
 
-- [ ] **A4.2** · p. 40–42 · P1 · ✅
+- [x] **A4.2** · p. 40–42 · P1 · ✅
   - **Problema:** dos criterios: 200 mm (crítico) vs 250 mm (repeticiones).
   - **Cambio:** un solo criterio explícito en `p3-reduccion.tex` y `p4-componentes.tex`.
 
@@ -169,7 +169,7 @@ documental citado**.
   - **Problema:** `C_CERT_BLOQUE = 0` (sin desviaciones certificadas).
   - **Cambio:** incorporar las desviaciones reales en la celda `VPC` del notebook.
 
-- [ ] **A6.2** · p. 38–39 · P1 · ✅
+- [x] **A6.2** · p. 38–39 · P1 · ✅
   - **Problema:** la hipótesis c_cert = 0 no se declara como limitación.
   - **Cambio:** declararla con su efecto sobre E en `PR/p3-reduccion.tex`.
 
@@ -248,7 +248,7 @@ documental citado**.
   - **Problema:** el 93,3 % se atribuye a la deriva.
   - **Cambio:** atribuirlo al patrón completo (certificado + deriva); la deriva sola es ≈78,6 % (`UT/mod.tex`, `UT/tablas/t4.tex`).
 
-- [ ] **C1.3** · p. 62 · P3 · 🔎
+- [x] **C1.3** · p. 62 · P3 · 🔎
   - **Problema:** «casi siete veces mayor que la repetibilidad» es ambiguo, no erróneo: frente a la repetibilidad típica (media 10,0 µm) son 6,3×; frente al punto peor (16,55 µm), 3,8×.
   - **Cambio:** precisar el referente («frente a la repetibilidad típica de ~10 µm»).
 
@@ -337,7 +337,7 @@ documental citado**.
 
 ### D3. Fundamento físico
 
-- [ ] **D3.1** · p. 27 · P1 · ✅
+- [x] **D3.1** · p. 27 · P1 · ✅
   - **Problema:** fuerza Kelvin sin el factor 1/2 del dipolo inducido lineal (ec. 70).
   - **Cambio:** añadir 1/2 o justificar χ_m efectiva.
 
@@ -349,7 +349,7 @@ documental citado**.
   - **Problema:** no se dice cómo se compensan retardo de suela y trayecto oblicuo.
   - **Cambio:** documentar el método (¿sonda dual?) en `inf/c1p5-end.tex` y `UT/mod.tex`.
 
-- [ ] **D3.4** · p. 31 · P3 · ✅
+- [x] **D3.4** · p. 31 · P3 · ✅
   - **Problema:** 70 µm presentados como capacidad real de inspección visual.
   - **Cambio:** presentarlos como estimación ideal dependiente de contraste, luz y geometría.
 

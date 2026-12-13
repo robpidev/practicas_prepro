@@ -150,17 +150,20 @@ de contaminantes ($\mu_{aire}\approx 1$), la reluctancia local sube de golpe
 ($\mathcal{R}_{grieta} \gg \mathcal{R}_{mat}$). Ese gradiente obliga a las líneas de
 campo a deformarse y a salir por la superficie, lo que produce un campo disperso
 conocido como fuga de flujo magnético (\textit{Magnetic Flux Leakage}, MFL)
-\parencite{rao2012}. \todo{D3.1: falta el factor $1/2$ de la fuerza sobre un dipolo inducido lineal, o justificar que $\chi_m$ es la susceptibilidad efectiva.}
+\parencite{rao2012}.
 
 Las partículas ferromagnéticas que se espolvorean encima son
 atraídas hacia las zonas de mayor gradiente de $|\vec{B}|^2$ por la fuerza Kelvin:
 
 \begin{equation}
-  \vec{F}_m = \frac{V_p\,\chi_m}{\mu_0}\,\nabla |\vec{B}|^2,
+  \vec{F}_m = \frac{V_p\,\chi_m}{2\mu_0}\,\nabla |\vec{B}|^2,
   \label{eq:fuerza-kelvin}
 \end{equation}
 
-con $V_p$ el volumen de la partícula y $\chi_m$ su susceptibilidad magnética.
+con $V_p$ el volumen de la partícula y $\chi_m$ su susceptibilidad magnética. El factor
+$1/2$ corresponde a un dipolo \emph{inducido} lineal: en ese caso la energía es
+$-\tfrac{1}{2}\vec{m}\cdot\vec{B}$, mientras que para un dipolo permanente sería
+$-\vec{m}\cdot\vec{B}$.
 
 \begin{figure}[ht]
 \centering
@@ -483,10 +486,11 @@ visual angular $\theta_{min}\approx 1$ minuto de arco $= 2.91\times10^{-4}\ \tex
   \label{eq:agudeza-visual}
 \end{equation}
 
-\todo{D3.4: presentar los 70~$\mu$m como estimaci\'on ideal de agudeza, dependiente de contraste, iluminaci\'on y geometr\'ia.}
-
 A la distancia de visión cercana, $d_{vis} = 250\ \text{mm}$, queda
-$\Delta x_{min}\approx 0.07\ \text{mm}$ ($70\ \mu\text{m}$).
+$\Delta x_{min}\approx 0.07\ \text{mm}$ ($70\ \mu\text{m}$). Es un límite ideal de
+agudeza: en la práctica la detección depende del contraste, de la iluminancia sobre la
+superficie y de la geometría de observación, de modo que el valor no debe tomarse como
+la capacidad real de detección del método.
 
 \paragraph{Clasificación estandarizada del ensayo (ISO 17637 / ASME Sec. V Art. 9)}
 

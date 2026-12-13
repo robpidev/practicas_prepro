@@ -40,8 +40,6 @@ La componente asociada al error de contacto de la superficie parcial,
 $u(L_{i_E})$, se dedujo en la ecuación~\eqref{eq:sigma-LiE}. A continuación se
 estiman las restantes aplicando \eqref{eq:componente-general}.
 
-\todo{A4.2: unificar el criterio: la sección anterior elige 200~mm como punto crítico y aquí se repiten mediciones en 250~mm. Explicar la elección una sola vez.}
-
 \subsubsection*{Error de repetibilidad de contacto de la superficie parcial}
 
 Sea $R_p$ cada una de las $n$ lecturas repetidas y $\bk{R}_n$ su media muestral. La
@@ -61,9 +59,14 @@ observaciones independientes se reduce por el factor $1/\sqrt{n}$:
     \label{eq:sigma-LiR}
 \end{equation}
 
-Las $n = 5$ repeticiones se efectúan en el punto de $250$ mm, seleccionado por ser
-el de mayor lectura de la serie (ante el empate en $E$ entre $100$ mm y $200$ mm se
-opta por el extremo del alcance, donde el error de repetibilidad suele ser mayor):
+Las $n = 5$ repeticiones se efectúan en $250$ mm, el punto de mayor longitud del
+alcance, conforme al procedimiento PC-012 \parencite{inacal_pc012}, que sitúa el ensayo
+de repetibilidad en el extremo superior de la serie. No se eligen en el punto de mayor
+error de contacto porque son dos fenómenos distintos: $E$ mide la dispersión entre
+posiciones de las mordazas y se evalúa donde es máxima ($100$, $150$ y $200$ mm),
+mientras que la repetibilidad mide la dispersión de lecturas repetidas en un mismo
+punto. En $250$ mm las tres posiciones coinciden ($E = 0$), de modo que la dispersión
+observada allí no está contaminada por el efecto de posición:
 
 \input{c3-calibration/pie-de-rey/tablas/t4.tex}
 
