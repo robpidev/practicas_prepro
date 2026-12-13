@@ -91,8 +91,6 @@ ecuación~\eqref{eq:sigma-c-num},
     \label{eq:sigma-c-num-valor}
 \end{equation}
 
-\todo{A5.5: reportar error $+$ $U$ por punto con $k$ y alcance, en lugar de una sola $U = 51{,}68~\mu$m.}
-
 y aplicando \eqref{eq:incertidumbre-expandida} con $k = 2$,
 
 \begin{equation}
@@ -139,20 +137,26 @@ método impide afirmar conformidad.
 \begin{table}[H]
 \centering
 \caption{Verificación de conformidad de los cinco puntos de calibración frente al
-EMPE y a la banda de aceptación de la regla de decisión.}
+EMPE y a la banda de aceptación de la regla de decisión. Mediciones de exteriores en
+el intervalo de $50$ a $250$ mm, con $k = 2$.}
 \label{tab:pie-rey-conformidad}
-\begin{tabular}{rrrc}
+\begin{tabular}{rrrrrl}
 \toprule
-$VP$ (mm) & $E$ ($\mu$m) & $|E| - \eta$ ($\mu$m) & Zona \\
+$VP$ (mm) & $E$ ($\mu$m) & $u_c(E)$ ($\mu$m) & $U(E)$ ($\mu$m) & $|E| - \eta$ ($\mu$m) & Zona \\
 \midrule
-$50$  & $-0.9$ & $-27.5$ & aceptación \\
-$100$ & $14.9$ & $-13.4$ & aceptación \\
-$150$ & $30.7$ & $+2.4$  & zona de incertidumbre \\
-$200$ & $29.9$ & $+1.6$  & zona de incertidumbre \\
-$250$ & $-4.3$ & $-24.0$ & aceptación \\
+$50$  & $-0.9$ & $25.84$ & $51.68$ & $-27.5$ & aceptación \\
+$100$ & $14.9$ & $25.84$ & $51.68$ & $-13.4$ & aceptación \\
+$150$ & $30.7$ & $25.84$ & $51.68$ & $+2.4$  & zona de incertidumbre \\
+$200$ & $29.9$ & $25.84$ & $51.68$ & $+1.6$  & zona de incertidumbre \\
+$250$ & $-4.3$ & $25.84$ & $51.68$ & $-24.0$ & aceptación \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+La incertidumbre expandida es la misma en los cinco puntos,
+$U(E) = k\,u_c(E) = 51.68\ \mu\text{m}$ con $k = 2$, porque el término dependiente de la
+longitud de la ecuación~\eqref{eq:U-vecL} aporta menos del $0.01$\,\% en el extremo del
+alcance. El resultado de cada punto se declara entonces como $E \pm U(E)$.
 
 El máximo error de indicación es $+30.7\ \mu\text{m}$ en $150$ mm, el $38$\,\% del
 límite permitido, y ningún punto supera el EMPE. Dos de los cinco puntos quedan, sin

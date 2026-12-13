@@ -3,7 +3,7 @@
 Todo lo que hay que corregir en `inf/`, derivado de la evaluación técnica (`inf/revition.pdf`) más
 las inconsistencias encontradas al contrastar el texto con las tablas y los notebooks.
 
-**Progreso: 15 / 78** (15 hechos · 63 pendientes)
+**Progreso: 16 / 78** (16 hechos · 62 pendientes)
 
 ## Estado de la revisión (auditoría del 12 dic 2026)
 
@@ -159,7 +159,7 @@ documental citado**.
   - **Problema:** `u(L_BP)` se evalúa solo con la pila de 250 mm y se aplica a los 5 puntos.
   - **Cambio:** calcularlo por punto y discutir correlación y película de adherencia.
 
-- [ ] **A5.5** · p. 47 · P1 · ✅
+- [x] **A5.5** · p. 47 · P1 · ✅
   - **Problema:** un único U = 51,68 µm global.
   - **Cambio:** reportar error + U por punto con k y alcance.
 
