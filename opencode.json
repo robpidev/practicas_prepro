@@ -5,6 +5,7 @@
       "jupyter": {
         "type": "local",
         "command": ["uvx", "jupyter-mcp-server@latest"],
+        "protocol": "legacy",
         "environment": {
           "JUPYTER_URL": "http://localhost:8888",
           "JUPYTER_TOKEN": "practicas-prepro-local",
